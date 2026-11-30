@@ -38,7 +38,7 @@ body.home { --ink: #102F56; --bg: #FBFCFA; --card: #FFFFFF; --muted: #4A5D78; --
 .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 30px -16px 8px; padding: 6px 16px 18px; scrollbar-width: none; }
 .shots::-webkit-scrollbar { display: none; }
 .shots img { flex: none; width: min(68vw, 270px); height: auto; aspect-ratio: 9 / 16; border-radius: 22px; scroll-snap-align: center; box-shadow: 0 10px 28px rgba(16, 47, 86, 0.16); }
-@media (min-width: 860px) { .home main { max-width: 900px; } .shots { justify-content: center; overflow: visible; margin: 36px 0 8px; } }
+@media (min-width: 860px) { .home main { max-width: 900px; } .home .features { grid-template-columns: repeat(4, 1fr); } .shots { justify-content: center; overflow: visible; margin: 36px 0 8px; } }
 .home h2.big { font-size: 26px; font-weight: 900; text-align: center; margin: 26px 0 6px; }
 .features { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 16px 0 8px; }
 .feature { border-radius: 20px; padding: 16px 18px; }
@@ -50,6 +50,30 @@ body.home { --ink: #102F56; --bg: #FBFCFA; --card: #FFFFFF; --muted: #4A5D78; --
 .end .store { background: #FFFFFF; color: #0B0B0F; }
 .weblink { display: block; box-sizing: border-box; width: 230px; margin: 14px auto 0; padding: 14px 10px; text-align: center; font-size: 16px; white-space: nowrap; border-radius: 16px; border: 2px solid var(--ink); color: var(--ink); font-weight: 700; text-decoration: none; }
 .end .weblink { border-color: #FFFFFF; color: #FFFFFF; }
+.home section.block { margin: 34px 0 0; }
+.home .block > h2 { font-size: 26px; font-weight: 900; text-align: center; margin: 0 0 14px; }
+.steps { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); counter-reset: step; }
+.step { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 16px 18px 16px 62px; position: relative; }
+.step::before { counter-increment: step; content: counter(step); position: absolute; left: 16px; top: 14px; width: 34px; height: 34px; border-radius: 50%; background: var(--yellow); color: #102F56; font-weight: 900; display: flex; align-items: center; justify-content: center; }
+.step h3 { font-size: 17px; margin: 0 0 2px; }
+.step p { margin: 0; color: var(--muted); font-size: 16px; }
+.about { background: #FFF3C9; border-radius: 26px; padding: 22px 22px 14px; }
+.about .portrait { display: block; width: 150px; height: 150px; margin: 0 auto 14px; border-radius: 50%; object-fit: cover; background: #FFFFFF; border: 4px solid #FFFFFF; box-shadow: 0 8px 20px rgba(16, 47, 86, 0.15); }
+.about h3 { font-size: 19px; margin: 14px 0 6px; }
+.about h3:first-child { margin-top: 0; }
+.about .sign { font-weight: 700; margin-top: 12px; }
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 18px; margin: 10px 0; }
+.faq summary { cursor: pointer; list-style: none; padding: 15px 48px 15px 18px; font-weight: 700; position: relative; }
+.faq summary::-webkit-details-marker { display: none; }
+.faq summary::after { content: '+'; position: absolute; right: 18px; top: 50%; transform: translateY(-50%); font-size: 24px; font-weight: 400; }
+.faq details[open] summary::after { content: '–'; }
+.faq details p { padding: 0 18px; color: var(--muted); }
+.faq details p:last-child { padding-bottom: 6px; }
+.contact { text-align: center; }
+.contact .mail { display: inline-block; font-size: 20px; font-weight: 800; background: var(--yellow); color: #102F56; text-decoration: none; border-radius: 14px; padding: 10px 18px; margin: 4px 0 14px; }
+.socials { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+.socials a { display: inline-flex; align-items: center; gap: 8px; border: 2px solid var(--ink); border-radius: 999px; padding: 8px 16px; font-weight: 700; text-decoration: none; }
+.socials svg { width: 18px; height: 18px; }
 nav { display: flex; flex-wrap: wrap; gap: 10px 18px; justify-content: center; margin-top: 28px; color: var(--muted); font-size: 15px; }
 </style>
 <meta name="description" content="Anim’Up, l’appli des animateurs de centres de loisirs et de colos&nbsp;: petits jeux, grands jeux, chants, activités manuelles et plannings tout prêts. Sur iPhone et Android.">
@@ -96,14 +120,46 @@ nav { display: flex; flex-wrap: wrap; gap: 10px 18px; justify-content: center; m
 <div class="feature" style="background:#EFE9FD"><h3>Plannings de la semaine</h3><p>Des semaines à thème jour par jour, ou ton propre planning à imprimer.</p></div>
 <div class="feature" style="background:#FDE7EF"><h3>Trouve-moi une activité</h3><p>Tu donnes l’âge, le nombre d’enfants et le lieu&nbsp;: l’appli choisit pour toi.</p></div>
 <div class="feature" style="background:#FFEBDD"><h3>Activités manuelles</h3><p>Des bricolages expliqués pas à pas, avec les modèles en PDF.</p></div>
+<div class="feature" style="background:#E2F5EF"><h3>Sorties autour du centre</h3><p>Les parcs, piscines, musées et autres sorties près de ton centre, avec l’adresse et le contact.</p></div>
+<div class="feature" style="background:#FFF3C9"><h3>Boîte à outils</h3><p>Le minuteur, le chapeau à prénoms, les équipes et le tableau des scores, pour mener le jeu.</p></div>
 </div>
+<section class="block"><h2>Comment ça marche</h2>
+<div class="steps">
+<div class="step"><h3>Tu choisis</h3><p>L’âge de ton groupe, le nombre d’enfants, le lieu et le temps que tu as.</p></div>
+<div class="step"><h3>Tu prépares</h3><p>La fiche te donne les règles, le matériel et les supports à imprimer.</p></div>
+<div class="step"><h3>Tu animes</h3><p>Tu lances le jeu, et tu gardes tes préférés en favoris pour la prochaine fois.</p></div>
+</div></section>
+<section class="block" id="qui"><h2>Qui est derrière Anim’Up</h2>
+<div class="about">
+<img class="portrait" src="ryan.webp" alt="Ryan, créateur d’Anim’Up" width="300" height="300" loading="lazy">
+<h3>Un animateur, pour les animateurs</h3>
+<p>Je m’appelle Ryan. J’ai commencé comme animateur en 2018, puis j’ai passé mon BAFD et mon DEJEPS. J’ai dirigé des colos et des accueils de loisirs&nbsp;: je sais ce que c’est de préparer une semaine d’animation avec une équipe.</p>
+<p>J’ai créé Anim’Up tout seul, et je la fais grandir avec les retours des animateurs qui l’utilisent.</p>
+<h3>Pourquoi Anim’Up</h3>
+<p>J’ai eu la chance de croiser de super animateurs, et ce sont eux qui m’ont donné le goût du métier.</p>
+<p>J’ai toujours vu les choses en grand. Je ne voulais pas seulement faire de belles animations dans mon centre&nbsp;: je voulais aider un maximum d’accueils de loisirs. Avec Anim’Up, n’importe quel animateur, même débutant, trouve en quelques secondes un jeu adapté à son groupe, avec tout ce qu’il faut pour le lancer.</p>
+<p class="sign">Ryan, créateur d’Anim’Up</p>
+</div></section>
+<section class="block faq" id="questions"><h2>Tes questions</h2>
+<details><summary>Anim’Up, c’est pour qui&nbsp;?</summary><p>Pour les animateurs et animatrices de centres de loisirs, de colos et de périscolaire, débutants ou expérimentés. Si tu passes ton BAFA, c’est aussi un bon moyen d’avoir des idées avant ton stage pratique.</p></details>
+<details><summary>Pour quels âges sont les activités&nbsp;?</summary><p>De la petite section de maternelle jusqu’à 12 ans : petite, moyenne et grande section, 6–7 ans et 8–12 ans. Chaque fiche dit pour quel âge elle marche.</p></details>
+<details><summary>Je peux l’utiliser sur ordinateur&nbsp;?</summary><p>Oui. Anim’Up existe aussi sur le web, à l’adresse animup.fr/app, avec le même compte que sur ton téléphone. Pratique pour préparer ta semaine et imprimer.</p></details>
+<details><summary>C’est quoi Premium&nbsp;?</summary><p>Avec un simple compte, tu as déjà tous les chants et un planning complet par tranche d’âge, avec ses activités. Premium ouvre tout le reste : tous les jeux, les grands jeux en kit, tous les plannings et leurs supports à imprimer.</p><p>C’est 4,99 € par mois ou 34,99 € par an, avec 7 jours d’essai. Sans publicité.</p></details>
+<details><summary>Comment j’arrête mon abonnement&nbsp;?</summary><p>Sur iPhone, dans les réglages de ton compte Apple (Abonnements). Sur Android, dans Google Play (Paiements et abonnements). Si tu l’as pris sur le site, depuis l’écran Premium de la version web ou le lien reçu par e-mail.</p></details>
+<details><summary>Je peux proposer un jeu&nbsp;?</summary><p>Oui, et ça nous fait très plaisir. Dans l’appli, va dans Profil puis « Propose ton activité ». On la relit, et si elle est retenue, elle rejoint Anim’Up.</p></details>
+<details><summary>Que faites-vous de mes données&nbsp;?</summary><p>Le strict nécessaire pour faire marcher ton compte, rien n’est revendu. Tout est expliqué dans la <a href="/confidentialite/">politique de confidentialité</a>, et tu peux <a href="/suppression-compte/">supprimer ton compte</a> quand tu veux.</p></details>
+</section>
 <section class="end"><h2>Ta prochaine anim est déjà prête</h2><p>Télécharge Anim’Up sur ton téléphone.</p>
 <div class="stores">
 <a class="store" data-os="ios" href="https://apps.apple.com/fr/app/animup/id6825064951"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></svg><span><small>Télécharger dans</small><strong>l’App Store</strong></span></a>
 <a class="store" data-os="android" href="https://play.google.com/store/apps/details?id=fr.animup.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00D7FE" d="M3.6 1.8 13.4 12l-9.8 10.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#FFCE00" d="m16.8 8.6 3.6 2.1c1 .6 1 2 0 2.6l-3.6 2.1L13.4 12z"/><path fill="#00F076" d="M3.6 1.8c.4-.2.9-.2 1.4.1l11.8 6.7L13.4 12z"/><path fill="#FF3A44" d="M13.4 12l3.4 3.4L5 22.1c-.5.3-1 .3-1.4.1z"/></svg><span><small>Disponible sur</small><strong>Google Play</strong></span></a>
 </div>
 <a class="weblink" href="/app/">Utiliser Anim’Up sur le web</a></section>
-<section class="card"><h2>Contact</h2><p>Une question, une idée de jeu&nbsp;? Écris-nous à <a href="mailto:contact@animup.fr">contact@animup.fr</a>.</p></section>
+<section class="block contact" id="contact"><h2>Contact</h2>
+<p class="intro">Une question, une idée de jeu, un souci avec ton compte, ou tu travailles pour un organisme de colos&nbsp;? Écris-nous, on répond vite.</p>
+<a class="mail" href="mailto:contact@animup.fr">contact@animup.fr</a>
+<div class="socials"><a href="https://www.instagram.com/animup.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg>Instagram</a><a href="https://www.tiktok.com/@animup.app"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.6 2h-3.4v13.3a2.9 2.9 0 1 1-2.9-2.9c.3 0 .6 0 .9.1V9.1a6.4 6.4 0 1 0 5.4 6.3V8.7a8 8 0 0 0 4.6 1.4V6.7a4.6 4.6 0 0 1-4.6-4.7z"/></svg>TikTok</a></div>
+</section>
 <script>if (/android/i.test(navigator.userAgent)) document.querySelectorAll('.stores').forEach(s => s.prepend(s.querySelector('[data-os=android]')));</script>
 <nav><a href="/">Accueil</a><a href="/app/">Version web</a><a href="/confidentialite/">Confidentialité</a><a href="/conditions/">Conditions d’utilisation</a><a href="/suppression-compte/">Supprimer mon compte</a></nav>
 </main>
