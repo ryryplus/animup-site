@@ -526,3 +526,6 @@ ui/outil-minuteur.png
 ui/outil-tirage.png
 ui/outil-equipes.png
 ui/outil-points.png
+le-facteur-fou.jpg
+le-bougeoir-magique.jpg
+a-la-recherche-de-biscotte.jpg
