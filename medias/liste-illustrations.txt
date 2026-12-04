@@ -529,3 +529,4 @@ ui/outil-points.png
 le-facteur-fou.jpg
 le-bougeoir-magique.jpg
 a-la-recherche-de-biscotte.jpg
+le-chifoumi-des-cerceaux.jpg
