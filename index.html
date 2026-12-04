@@ -38,7 +38,7 @@ body.home { --ink: #102F56; --bg: #FBFCFA; --card: #FFFFFF; --muted: #4A5D78; --
 .shots { display: flex; gap: 14px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 30px -16px 8px; padding: 6px 16px 18px; scrollbar-width: none; }
 .shots::-webkit-scrollbar { display: none; }
 .shots img { flex: none; width: min(68vw, 270px); height: auto; aspect-ratio: 9 / 16; border-radius: 22px; scroll-snap-align: center; box-shadow: 0 10px 28px rgba(16, 47, 86, 0.16); }
-@media (min-width: 860px) { .home main { max-width: 900px; } .home .features { grid-template-columns: repeat(4, 1fr); } .shots { justify-content: center; overflow: visible; margin: 36px 0 8px; } }
+@media (min-width: 860px) { .home main { max-width: 900px; } .home .features { grid-template-columns: repeat(4, 1fr); } .shots { justify-content: center; overflow: visible; margin: 36px 0 8px; } .shots img { width: 205px; } }
 .home h2.big { font-size: 26px; font-weight: 900; text-align: center; margin: 26px 0 6px; }
 .features { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin: 16px 0 8px; }
 .feature { border-radius: 20px; padding: 16px 18px; }
@@ -108,9 +108,10 @@ nav { display: flex; flex-wrap: wrap; gap: 10px 18px; justify-content: center; m
 </div>
 <a class="weblink" href="/app/">Utiliser Anim’Up sur le web</a>
 <div class="shots">
-<img src="capture-1-accueil.webp" alt="L’accueil d’Anim’Up : petits jeux, grands jeux, chants, activités manuelles, plannings" width="540" height="960">
-<img src="capture-2-recherche.webp" alt="La recherche avec les filtres : âge, nombre d’enfants, lieu, durée" width="540" height="960" loading="lazy">
-<img src="capture-3-grand-jeu.webp" alt="Une fiche de grand jeu prête à lancer" width="540" height="960" loading="lazy">
+<img src="capture-1-accueil.webp" alt="L’accueil d’Anim’Up : grands jeux, petits jeux, chants, plannings, Sorties et Boîte à outils" width="540" height="960">
+<img src="capture-2-sorties.webp" alt="Les Sorties : bowling, piscine, musées et parcs autour de ton centre" width="540" height="960" loading="lazy">
+<img src="capture-3-boite-a-outils.webp" alt="La Boîte à outils : minuteur, tirage au sort, équipes, tableau des scores" width="540" height="960" loading="lazy">
+<img src="capture-4-grand-jeu.webp" alt="Une fiche de grand jeu prête à lancer" width="540" height="960" loading="lazy">
 </div>
 <h2 class="big">Tout ce qu’il te faut pour animer</h2>
 <div class="features">
