@@ -530,3 +530,16 @@ le-facteur-fou.jpg
 le-bougeoir-magique.jpg
 a-la-recherche-de-biscotte.jpg
 le-chifoumi-des-cerceaux.jpg
+ui/reglementation.png
+ui/regle-encadrement.png
+ui/regle-diplomes.png
+ui/regle-projet.png
+ui/regle-fiche.png
+ui/regle-baignade.png
+ui/regle-sorties.png
+ui/regle-infirmerie.png
+ui/regle-transports.png
+ui/regle-protection.png
+ui/regle-sport.png
+ui/regle-bafa.png
+ui/regle-bafd.png
