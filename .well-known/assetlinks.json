@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "fr.animup.app",
+      "sha256_cert_fingerprints": [
+        "5E:CE:B3:DB:13:D6:0E:B2:57:D9:99:77:60:DC:D1:2D:C5:45:C2:00:D6:C5:D8:49:45:7C:5B:B1:53:79:84:B7",
+        "72:0C:89:7B:03:90:F7:42:8A:C5:87:9B:74:E8:33:AD:6E:23:68:0F:25:75:32:07:BD:88:16:23:5A:7F:6A:63",
+        "E1:27:C0:4D:AE:05:B7:2E:E5:8A:E8:AA:44:01:95:A6:42:F7:24:66:3A:96:E9:5D:A3:94:70:8D:76:EB:B4:89"
+      ]
+    }
+  }
+]
