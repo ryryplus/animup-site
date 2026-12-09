@@ -548,3 +548,5 @@ ui/conseil-enfants.png
 ui/conseil-moments.png
 ui/conseil-preparer.png
 ui/conseil-parents.png
+ui/conseil-toi.png
+ui/conseil-securite.png
