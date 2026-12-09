@@ -543,3 +543,10 @@ ui/regle-protection.png
 ui/regle-sport.png
 ui/regle-bafa.png
 ui/regle-bafd.png
+ui/conseil-groupe.png
+ui/conseil-enfants.png
+ui/conseil-moments.png
+ui/conseil-preparer.png
+ui/conseil-parents.png
+ui/conseil-toi.png
+ui/conseil-securite.png
