@@ -1,0 +1,22 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "JX3BVMW732.fr.animup.app"
+        ],
+        "components": [
+          {
+            "/": "/app/auth/*"
+          }
+        ]
+      },
+      {
+        "appID": "JX3BVMW732.fr.animup.app",
+        "paths": [
+          "/app/auth/*"
+        ]
+      }
+    ]
+  }
+}
